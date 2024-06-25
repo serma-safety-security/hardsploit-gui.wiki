@@ -12,7 +12,7 @@
 <h3><a href="https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit-gui/-/wikis/Component-Commands">Component Commands</a></h3>
 </li>
 <li>
-<h3><a href="https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit-gui/-/wikis/Component-Wiring">Component Wiring</a></h3>
+<h3><a href="https://github.com/serma-safety-security/hardsploit-gui/wiki/Component-Wiring">Component Wiring</a></h3>
 </li>
 </ul>
 
