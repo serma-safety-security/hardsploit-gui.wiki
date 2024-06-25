@@ -6,12 +6,17 @@
   <li>The Hardsploit board needs to be plugged to your computer and detected by the Hardsploit GUI</li>
   <li>The component you want to work with must be correctly wired to the Hardsploit board</li>
 </ul>
-
 <br>
 <h1>SPI Bus</h1>
 <br>
 <h2>SPI Settings</h2>
+
+
 <img src="uploads/5931c2f656e023e33b724f8c859c2ea8/spi_settings.png" />
+![bus_settings](https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)
+![bus_settings](https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)
+
+
 <p>To avoid you re-writing the same data every time you launch Hardsploit to work on the same component, you can save some parameters in the database.</p>
 <p>As always, you can find the right value by reading the datasheet of your SPI component</p>
 <br>
