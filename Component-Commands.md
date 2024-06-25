@@ -16,9 +16,9 @@
 <br>
 <h2>SPI Commands</h2>
 <p>Here you can find all the commands you saved with their names and global descriptions. You can filter the results by using the filter field in the top of the table.</p>
-<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)" />
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/50640263-d934-476f-acca-17c24b468535)" />
 <p>To create a new SPI command, click the "New Command" button at the bottom of the window.</p>
-<img src="uploads/2734c0cd97985ce429de6a8d666065c4/SPI_command_editor.png" />
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/69a48dd3-bcbb-4fd8-84b2-679f28a7c65d" />
 <p>At the top you can find</p>
 <code>1. The details about what chip we are currently working with, the bus and because it's a new command we have nothing in "Current command"
 2. Name of the command
@@ -71,7 +71,7 @@
 <br>
 <h1>I2C Bus</h1>
 <h2>I2C Settings</h2>
-<img src="uploads/d1f13b363d94e5999643d459f13d20ac/I2C_settings.png" />
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/615bba08-93d2-413c-af70-abf32dbf4e80" />
 <p>To avoid re-writing the same thing again and again every time you launch Hardsploit to work on the same component, you can save some parameters in the database.</p>
 <ol>
   <li>The Write (W) base address</li>
@@ -108,4 +108,4 @@
 </ol>
 <br>
 <h2>I2C Commands</h2>
-<img src="uploads/e390fed15570d46eef7fd7b6530ad547/I2C_commands.png" />
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/2965bce8-2d1b-41a0-9ea5-cc6e77100a52" />
