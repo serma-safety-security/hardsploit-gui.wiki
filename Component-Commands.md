@@ -11,18 +11,14 @@
 <br>
 <h2>SPI Settings</h2>
 
-
-<img src="uploads/5931c2f656e023e33b724f8c859c2ea8/spi_settings.png" />
 ![bus_settings](https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)
-![bus_settings](https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)
-
 
 <p>To avoid you re-writing the same data every time you launch Hardsploit to work on the same component, you can save some parameters in the database.</p>
 <p>As always, you can find the right value by reading the datasheet of your SPI component</p>
 <br>
 <h2>SPI Commands</h2>
 <p>Here you can find all the commands you saved with their names and global descriptions. You can filter the results by using the filter field in the top of the table.</p>
-<img src="uploads/fed708c3b107f4188269ee7c4d45bccc/SPI_commands.png" />
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)" />
 <p>To create a new SPI command, click the "New Command" button at the bottom of the window.</p>
 <img src="uploads/2734c0cd97985ce429de6a8d666065c4/SPI_command_editor.png" />
 <p>At the top you can find</p>
