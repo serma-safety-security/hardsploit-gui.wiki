@@ -10,9 +10,7 @@
 <h1>SPI Bus</h1>
 <br>
 <h2>SPI Settings</h2>
-
-![bus_settings](https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)
-
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/873a0baa-81c3-424c-9eed-01f9978e8fca)" />
 <p>To avoid you re-writing the same data every time you launch Hardsploit to work on the same component, you can save some parameters in the database.</p>
 <p>As always, you can find the right value by reading the datasheet of your SPI component</p>
 <br>
