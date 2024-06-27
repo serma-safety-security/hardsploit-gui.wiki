@@ -10,9 +10,10 @@
 <code>  /!\ You need to connect the Hardsploit board to you computer in order to use the wiring helper</code>
 <br>
 <br>
-<img src="uploads/82aca54938e925285249dbad9a9fdd8c/component-wiring-leds.png" alt="Hardsploit Board">
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/53b487c5-b9b2-43a0-b5b2-54b117f70fad" alt="Hardsploit Board">
+
 <p>After creating your component, the Wiring module will take the shape of it and the number of pin to draw it, like in a datasheet:</p>
-<img src="uploads/8c1c507c00db50edcf4ed92a09063c22/wiring_helper.png.png" alt="Wiring helper">
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/4e3c26a3-e643-4929-8bd3-5b34561ad019" alt="Wiring helper">
 
 <h1>Wiring exemple</h1>
 <p>
@@ -21,13 +22,14 @@
   The package (datasheet):
 
 </p>
-<img src="uploads/6a9e3ee37262fbaf035d6432b5ab6757/component-wiring-i2c.png" alt="">
+<img src="" alt="">
 <p>The chip:</p>
-<img src="uploads/bb221ab2c65d61bb869315e43a47f643/training_board.jpg" alt="" width="250">
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/00fb94c9-0879-479e-b5ac-9ace46ac4770" alt="" width="250">
 <p>First, we open the Wiring Helper of our component by clicking on the component reference in the main table, then by selecting the "Wiring" option and "Next"</p>
-<img src="uploads/eaee0d9afaad70df162459b68eab6491/i2c_chip_management.png" alt="">
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/4bbbfeb5-de4c-4d66-8e3e-90d9d1924831" alt="">
+
 <p>Here is the representation of our component:</p>
-<img src="uploads/7f2b01cc747efe516175c55936c759e0/i2c_wiring_helper.png.png" alt="">
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/bab2637c-1f44-4e71-9aed-1e438c12e223" alt="">
 
 <hr>
 <h3>Remember</h3>
@@ -44,7 +46,8 @@ For our component we have 2 pins to connect:
   <li>The SDA</li>
 </ul>
 <p>Now just click on the signal name / signal number you want to connect and look at the result directly on the Hardsploit board.</p>
-<img src="uploads/72769f651d99bef7e75811877ae23fe0/component_wiring_click.png" alt="">
+<img src="https://github.com/serma-safety-security/hardsploit-gui/assets/139353343/1bc939e6-7e40-4da1-903b-89194400a8b9" alt="">
+
 <h1>Power connectivity</h1>
 <br>
 <p>To power your component, you can find headers on both sides of the Hardsploit board.</p>
